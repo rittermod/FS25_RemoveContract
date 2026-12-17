@@ -7,12 +7,19 @@
     </title>
     <description>
         <en><![CDATA[
-Remove unwanted contracts from your contract list.
+Adds a "Remove Contract" button to the Contracts menu, so you can clear out contracts you don't want without accepting them.
+
+The contract list fills up with jobs you will never take. Remove Contract lets you delete the ones you don't want from the New list, one key press each, so the list shows only the work worth doing.
 
 Features:
-- Adds a "Remove Contract" button to the contracts menu
-- Keyboard shortcut: Press 'R' to remove selected contract
-- Configure keyboard shortcut in input settings
+- "Remove Contract" button in the Contracts menu for new contracts you have not accepted; active and finished contracts keep the game's own buttons
+- Removal is immediate, with no confirmation and no undo
+- Default key R, which you can change in the Controls settings
+
+Notes:
+- Singleplayer only.
+
+Source: https://github.com/rittermod/FS25_RemoveContract
 
 Changelog:
 1.0.0.1:
